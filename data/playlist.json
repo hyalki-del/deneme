@@ -18,16 +18,40 @@
     "file": "./songs/toto-holdtheline.txt"
   },
   {
-    "title": "Sari Cizmeli Mehmet Aga",
-    "artist": "Kurban",
+    "title": "Give In To Me",
+    "artist": "Three Days Grace",
     "key": "N/A",
-    "file": "./songs/kurban-saricizmelimehmetaga.txt"
+    "file": "./songs/threedaysgrace-giveintome.txt"
+  },
+  {
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "key": "Am",
+    "file": "./songs/survivor-burningheart.txt"
+  },
+  {
+    "title": "Sometimes I Feel Like Screaming",
+    "artist": "Deep Purple",
+    "key": "Dm",
+    "file": "./songs/deeppurple-sometimesifeellikescreaming.txt"
+  },
+  {
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "key": "Ab",
+    "file": "./songs/thepolice-everybreathyoutake.txt"
   },
   {
     "title": "Wasting Love",
     "artist": "Iron Maiden",
     "key": "Em",
     "file": "./songs/ironmaiden-wastinglove.txt"
+  },
+  {
+    "title": "Sari Cizmeli Mehmet Aga",
+    "artist": "Kurban",
+    "key": "N/A",
+    "file": "./songs/kurban-saricizmelimehmetaga.txt"
   },
   {
     "title": "Kryptonite",
@@ -46,12 +70,6 @@
     "artist": "Bon Jovi",
     "key": "Cm",
     "file": "./songs/bonjovi-itsmylife.txt"
-  },
-  {
-    "title": "Give In To Me",
-    "artist": "Three Days Grace",
-    "key": "N/A",
-    "file": "./songs/threedaysgrace-giveintome.txt"
   },
   {
     "title": "Symphony Of Destruction",
@@ -76,12 +94,6 @@
     "artist": "Bon Jovi",
     "key": "Cm",
     "file": "./songs/bonjovi-yougiveloveabadname.txt"
-  },
-  {
-    "title": "Sometimes I Feel Like Screaming",
-    "artist": "Deep Purple",
-    "key": "Dm",
-    "file": "./songs/deeppurple-sometimesifeellikescreaming.txt"
   },
   {
     "title": "No Prayer For The Dying",
@@ -168,12 +180,6 @@
     "file": "./songs/whitesnake-foolforyourloving.txt"
   },
   {
-    "title": "Burning Heart",
-    "artist": "Survivor",
-    "key": "Am",
-    "file": "./songs/survivor-burningheart.txt"
-  },
-  {
     "title": "The Final Countdown",
     "artist": "Europe",
     "key": "F#m",
@@ -202,11 +208,5 @@
     "artist": "MF&Ouml;",
     "key": "N/A",
     "file": "./songs/mfouml-elegunekarsi.txt"
-  },
-  {
-    "title": "Every Breath You Take",
-    "artist": "The Police",
-    "key": "Ab",
-    "file": "./songs/thepolice-everybreathyoutake.txt"
   }
 ]
